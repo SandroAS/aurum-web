@@ -1,0 +1,17 @@
+node_modules
+.next
+.next-*
+coverage
+playwright-report
+test-results
+e2e
+docs
+.env
+.env*.local
+*.tsbuildinfo
+src/**/*.test.ts
+src/**/*.test.tsx
+src/test
+vitest.config.mts
+vitest.setup.ts
+playwright*.ts
